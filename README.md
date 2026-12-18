@@ -3,8 +3,9 @@
 Sitio web profesional y portafolio personal de **Yeferson Abdiel Casilla Pérez**, enfocado en **Ingeniería de Sistemas, Desarrollo de Software e Infraestructura Tecnológica**.
 
 - **Dominio personalizado**: [https://yeffcasillard.quest](https://yeffcasillard.quest)
+- **GitHub Pages**: [https://yeffcasilla-ing.github.io/yeferson-portfolio/](https://yeffcasilla-ing.github.io/yeferson-portfolio/)
 - **Subdominio de hosting**: [http://yeffcasillard.kesug.com](http://yeffcasillard.kesug.com)
-- **GitHub**: [https://github.com/Deseex](https://github.com/Deseex)
+- **GitHub**: [https://github.com/yeffcasilla-ing](https://github.com/yeffcasilla-ing)
 - **Contacto**: [yeffcasilla@gmail.com](mailto:yeffcasilla@gmail.com)
 
 ---
