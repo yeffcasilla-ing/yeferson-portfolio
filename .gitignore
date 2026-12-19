@@ -1,0 +1,14 @@
+# Build y dependencias locales
+node_modules/
+dist/
+.DS_Store
+Thumbs.db
+
+# Seguridad — nunca subir secretos ni claves
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+id_rsa*
+id_ed25519*
